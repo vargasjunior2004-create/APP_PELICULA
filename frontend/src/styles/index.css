@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta del producto (Material Design 3 tokens) */
+  --color-primary: #0a2463;
+  --color-primary-hover: #132c6b;
+  --color-secondary: #1e3a8a;
+  --color-surface: #0b0b0b;
+  --color-surface-raised: #1a1a1a;
+  --color-content-primary: #ffffff;
+  --color-content-secondary: #b0b0b0;
+  --color-accent: #3b82f6;
+  --color-md3-error: #f87171;
+  --color-md3-outline: #2a2a2a;
+
+  /* Radii MD3 */
+  --radius-md3-sm: 8px;
+  --radius-md3-md: 12px;
+  --radius-md3-lg: 16px;
+
+  /* Elevación MD3 */
+  --shadow-md3-elevation1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 1px 3px 1px rgba(0, 0, 0, 0.15);
+  --shadow-md3-elevation2: 0 1px 2px rgba(0, 0, 0, 0.3), 0 2px 6px 2px rgba(0, 0, 0, 0.15);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-surface);
+  color: var(--color-content-primary);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Oculta scrollbars de carruseles horizontales */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Gradiente de protección para texto sobre imágenes */
+.hero-fade {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 11, 11, 0) 0%,
+    rgba(11, 11, 11, 0.55) 55%,
+    rgba(11, 11, 11, 0.97) 100%
+  );
+}
